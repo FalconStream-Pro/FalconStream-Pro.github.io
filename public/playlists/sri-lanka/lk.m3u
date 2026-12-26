@@ -3,10 +3,16 @@
 https://www.youtube.com/embed/live_stream?channel=UCCK3OZi788Ok44K97WAhLKQ
 #EXTINF:-1 tvg-id="HiruTV.lk@SD" tvg-logo="/logos/lk/HiruTV.png" group-title="Entertainment",Hiru TV (360p) [Not 24/7]
 https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
+#EXTINF:-1 tvg-id="HiruTV.lk" tvg-logo="/logos/lk/HiruTV.png" group-title="Entertainment",Hiru TV (576p) [Sri Lanka only]
+https://str001.peotv.lk/ndrm/live/hiru/stream_0/index.m3u8
 #EXTINF:-1 tvg-id="ImaiTV.lk" tvg-logo="/logos/lk/ImaiTV.png" group-title="Entertainment",Imai TV (1080p) [Not 24/7]
 https://live20.bozztv.com/akamaissh101/ssh101/imaitv/playlist.m3u8
+#EXTINF:-1 tvg-id="ITN.lk" tvg-logo="/logos/lk/ITN.png" group-title="Entertainment",ITN (576p) [Sri Lanka only]
+https://str001.peotv.lk/ndrm/live/itn/master.m3u8
 #EXTINF:-1 tvg-id="ITN.lk" tvg-logo="/logos/lk/ITN.png" group-title="Entertainment",ITN (YouTube) [Not 24/7]
 https://www.youtube.com/embed/live_stream?channel=UCQTcNhAZidy1i9wwmdgf2Lw
+#EXTINF:-1 tvg-id="Rupavahini.lk" tvg-logo="/logos/lk/Rupavahini.png" group-title="Entertainment",Jathika Rupavahini (576p) [Sri Lanka only]
+https://str001.peotv.lk/ndrm/live/rupavahini/master.m3u8
 #EXTINF:-1 tvg-id="Rupavahini.lk" tvg-logo="/logos/lk/Rupavahini.png" group-title="Entertainment",Jathika Rupavahini (720p)
 https://rpn.bozztv.com/slrclive/slrc/slrclive/index.m3u8
 #EXTINF:-1 tvg-id="Rupavahini.lk" tvg-logo="/logos/lk/Rupavahini.png" group-title="Entertainment",Jathika Rupavahini (YouTube) [Not 24/7]
@@ -21,14 +27,24 @@ https://www.youtube.com/embed/live_stream?channel=UCEwh9uOc4CE561y_KHN4Xug
 https://www.youtube.com/embed/live_stream?channel=UCj-bQzHpWB5MtmJoDzizzbw
 #EXTINF:-1 tvg-id="ShakthiTV.lk@SD" tvg-logo="/logos/lk/ShakthiTV.png" group-title="Entertainment",Shakthi TV (576p)
 https://mumbai-edge.smartplaytv.in/ShakthiTV/index.m3u8
+#EXTINF:-1 tvg-id="SirasaTV.lk" tvg-logo="/logos/lk/SirasaTV.png" group-title="Entertainment",Sirasa TV (576p) [Sri Lanka only]
+https://str001.peotv.lk/ndrm/live/sirasa/master.m3u8
 #EXTINF:-1 tvg-id="SirasaTV.lk" tvg-logo="/logos/lk/SirasaTV.png" group-title="Entertainment",Sirasa TV (YouTube) [Not 24/7]
 https://www.youtube.com/embed/live_stream?channel=UCn0XmAUFv6d2tofMFEesSNw
 #EXTINF:-1 tvg-id="SiyathaTV.lk@SD" tvg-logo="/logos/lk/SiyathaTV.png" group-title="Entertainment",Siyatha TV (576p)
 https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8
+#EXTINF:-1 tvg-id="SiyathaTV.lk" tvg-logo="/logos/lk/SiyathaTV.png" group-title="Entertainment",Siyatha TV (576p) [Sri Lanka only]
+https://str001.peotv.lk/ndrm/live/siyatha/master.m3u8
+#EXTINF:-1 tvg-id="Swarnavahini.lk" tvg-logo="/logos/lk/Swarnavahini.png" group-title="Entertainment",Swarnavahini (576p) [Sri Lanka only]
+https://str001.peotv.lk/ndrm/live/swarnawahini/master.m3u8
 #EXTINF:-1 tvg-id="TalentTV.lk@HD" tvg-logo="/logos/lk/TalentTV.png" group-title="Sports",Talent TV (480p)
 https://cast.talenttv.lk/hls/mcrlo1ygwpu8x4bj/index.m3u8
 #EXTINF:-1 tvg-id="TheBuddhist.lk" tvg-logo="/logos/lk/TheBuddhist.png" group-title="Religious",The Buddhist (YouTube)
 https://www.youtube.com/embed/live_stream?channel=UC37lrcLuvJmWDoooxwiPXXA
+#EXTINF:-1 tvg-id="TNLTV.lk" tvg-logo="/logos/lk/TNLTV.png" group-title="Entertainment",TNL TV (576p) [Sri Lanka only]
+https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8
+#EXTINF:-1 tvg-id="TVDerana.lk" tvg-logo="/logos/lk/TVDerana.png" group-title="News",TV Derana (576p) [Sri Lanka only]
+https://str001.peotv.lk/ndrm/live/derana/master.m3u8
 #EXTINF:-1 tvg-id="TVDerana.lk" tvg-logo="/logos/lk/TVDerana.png" group-title="News",TV Derana (YouTube)
 https://www.youtube.com/embed/live_stream?channel=UCbkMFGQ_RWIf0OiYeOpf6Ng
 #EXTINF:-1 tvg-id="VasanthamTV.lk" tvg-logo="/logos/lk/VasanthamTV.png" group-title="Entertainment",Vasantham TV (YouTube) [Not 24/7]

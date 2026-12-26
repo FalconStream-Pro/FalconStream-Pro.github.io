@@ -12,6 +12,11 @@ with the status of their publicly known live streams.
 - Status is from the *Check Sri Lanka streams* workflow, which runs on a
   GitHub-hosted runner outside Sri Lanka. A stream that is geo-restricted to
   Sri Lanka, or not on air 24/7, can show as not working here.
+- **Sri Lanka only**: iptv-org lists SLT PEOTV streams
+  (`str001.peotv.lk/ndrm/live/...`) for TV Derana, Sirasa, Hiru, ITN,
+  Rupavahini, Siyatha, Swarnavahini and TNL. They are geo-blocked to Sri
+  Lanka (HTTP 403 elsewhere, including GitHub's test runners), so they are
+  in `lk.m3u` tagged *Sri Lanka only* and cannot be tested automatically.
 - **Radio**: 28 Sri Lankan FM and online radio stations from
   [radio-browser.info](https://www.radio-browser.info/) that play in a browser
   are in [`radio.m3u`](radio.m3u) (the site's Sri Lanka Radio preset).
