@@ -52,10 +52,18 @@ async function testList(presetName, noun) {
 
   let playing = 0;
   let tested = 0;
+  const skipped = [];
   const startTimes = [];
   for (let i = 0; i < count; i++) {
     const option = options.nth(i);
     const name = (await option.locator('p').first().innerText()).trim();
+    // Streams geo-blocked to Sri Lanka (tagged "Sri Lanka only") refuse
+    // GitHub's runners, which are outside Sri Lanka, so they cannot be
+    // tested here. List them instead of counting them as failures.
+    if (/Sri Lanka only/i.test(await option.innerText())) {
+      skipped.push(name);
+      continue;
+    }
     streamIssues = [];
     const clickedAt = await page.evaluate(() => performance.now());
     await option.click();
@@ -130,6 +138,11 @@ async function testList(presetName, noun) {
     }
     // Pause between channels so streams are not all opened at once
     await page.waitForTimeout(500);
+  }
+  if (skipped.length) {
+    const line = `⏭️ Not tested (Sri Lanka only, runner is outside Sri Lanka): ${skipped.join(', ')}`;
+    console.log(line);
+    summary.push(`- ${line}`);
   }
   if (tested) {
     log(playing >= Math.ceil(tested * MIN_PLAYING), `${playing} of ${tested} ${presetName} streams play in the browser`);
