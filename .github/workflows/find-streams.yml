@@ -21,7 +21,8 @@ permissions:
 
 jobs:
   find:
-    runs-on: ubuntu-latest
+    # Playwright 1.56 cannot install Chromium on ubuntu-latest (now Ubuntu 26.04)
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
 
@@ -51,7 +52,19 @@ jobs:
         run: node scripts/bench_player.cjs public/playlists/sri-lanka/sources/new-candidates.m3u
 
       - name: Diagnose streams that fail in the browser
-        run: python3 scripts/diagnose_stream.py https://teledrama.ebc.lk/TTT/proxy.php
+        # PEOTV streams iptv-org lists as geo-blocked to Sri Lanka, and other new links
+        run: >-
+          python3 scripts/diagnose_stream.py
+          https://str001.peotv.lk/ndrm/live/derana/master.m3u8
+          https://str001.peotv.lk/ndrm/live/sirasa/master.m3u8
+          https://str001.peotv.lk/ndrm/live/hiru/stream_0/index.m3u8
+          https://str001.peotv.lk/ndrm/live/itn/master.m3u8
+          https://str001.peotv.lk/ndrm/live/rupavahini/master.m3u8
+          https://str001.peotv.lk/ndrm/live/siyatha/master.m3u8
+          https://str001.peotv.lk/ndrm/live/swarnawahini/master.m3u8
+          https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8
+          https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8
+          https://teledrama.ebc.lk/TTT/proxy.php
 
       - name: Which official YouTube channels are live now
         # Rupavahini and the other state channels first, then the rest
