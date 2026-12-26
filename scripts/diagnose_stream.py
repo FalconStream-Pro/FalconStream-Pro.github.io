@@ -6,6 +6,7 @@ https://falconstream-pro.github.io would see them.
 Usage: diagnose_stream.py URL [URL ...]
 """
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -27,6 +28,14 @@ def hop(url, depth):
             print(f'{pad}   final={res.geturl()}')
             print(f'{pad}   content-type={res.headers.get("Content-Type")} '
                   f'acao={res.headers.get("Access-Control-Allow-Origin")} bytes={len(body)}')
+    except urllib.error.HTTPError as e:
+        # A refusal (e.g. a geo-block) still shows the server's CORS policy
+        body = e.read(300).decode('utf-8', 'replace').replace('\n', ' ')
+        print(f'{pad}! {e.code} {url}')
+        print(f'{pad}   server={e.headers.get("Server")} content-type={e.headers.get("Content-Type")} '
+              f'acao={e.headers.get("Access-Control-Allow-Origin")}')
+        print(f'{pad}   body: {body[:200]}')
+        return
     except Exception as e:  # noqa: BLE001 - report any network error
         print(f'{pad}! {url}: {type(e).__name__}: {str(e)[:100]}')
         return
