@@ -27,7 +27,7 @@ with the status of their publicly known live streams.
 |---|---|---|---|
 | A Plus Kids TV | kids | — No public stream known |  |
 | A/L Kuppiya Television | education | — No public stream known |  |
-| Ada Derana 24x7 | news | ✅ Working (official YouTube live) | [www.adaderana.lk](http://www.adaderana.lk/) |
+| Ada Derana 24x7 | news | ❌ Official YouTube live has ended (December 2026) | [www.adaderana.lk](http://www.adaderana.lk/) |
 | Ahasa TV | general | ❌ Stream (ahasatv.lk) blocks browsers (CORS) | [ahasatv.lk](https://ahasatv.lk/) |
 | Aksharaya TV | general | — No public stream known |  |
 | ART Television | general | — No public stream known | [iwsholdings.com](http://iwsholdings.com/) |
@@ -52,10 +52,10 @@ with the status of their publicly known live streams.
 | Guru TV | education | — No public stream known | [guru.lk](https://guru.lk/) |
 | Haritha TV | entertainment | ❌ No working stream (2 tested) | [harithanetwork.com](https://harithanetwork.com/) |
 | Hi TV |  | — No public stream known | [hitv.dailymirror.lk](http://hitv.dailymirror.lk/) |
-| Hiru TV | entertainment | ✅ Working | [www.hirutv.lk](https://www.hirutv.lk/) |
+| Hiru TV | entertainment | ✅ Working, plus 🇱🇰 PEOTV stream, Sri Lanka only | [www.hirutv.lk](https://www.hirutv.lk/) |
 | Holy Mary | religious | — No public stream known | [www.dantv.lk](https://www.dantv.lk/) |
 | Imai TV | culture | ✅ Working, but has been offline at times (marked Not 24/7) | [imaitv.com](https://imaitv.com/) |
-| ITN | entertainment | 🟡 Official YouTube live, only when the channel is broadcasting on YouTube (not 24/7) | [www.itntv.lk](https://www.itntv.lk/) |
+| ITN | entertainment | 🇱🇰 PEOTV stream, Sri Lanka only | [www.itntv.lk](https://www.itntv.lk/) |
 | Jaya TV | religious | ✅ Working | [www.jayatv.lk](https://www.jayatv.lk/) |
 | Kalvi TV-1 | education | — No public stream known | [www.dantv.lk](https://www.dantv.lk/) |
 | Kalvi TV-2 | education | — No public stream known | [www.dantv.lk](https://www.dantv.lk/) |
@@ -86,31 +86,31 @@ with the status of their publicly known live streams.
 | Pragna TV |  | ✅ Working (official YouTube live) |  |
 | Rangiri Sri Lanka TV |  | — No public stream known | [www.rangirisrilanka.lk/tv/home.html](http://www.rangirisrilanka.lk/tv/home.html) |
 | Ridee TV |  | — No public stream known |  |
-| Rupavahini (Jathika Rupavahini) | general | ✅ Working (720p HLS), plus the official YouTube live (not 24/7) | [www.rupavahini.lk](http://www.rupavahini.lk/) |
+| Rupavahini (Jathika Rupavahini) | general | ✅ Working (720p HLS), plus 🇱🇰 PEOTV stream, Sri Lanka only | [www.rupavahini.lk](http://www.rupavahini.lk/) |
 | Santhora TV |  | ❌ No working stream (4 tested) |  |
 | Sathi TV | religious | ✅ Working (official YouTube live) |  |
 | SBC TV | entertainment | — No public stream known | [sbc.lk](https://sbc.lk/) |
 | Shakthi TV |  | ✅ Working | [shakthitv.lk](https://shakthitv.lk/) |
 | Shraddha TV |  | ❌ No working stream (3 tested) | [www.shraddha.lk](https://www.shraddha.lk/) |
 | Sindu TV | music | — No public stream known | [www.sindutv.com](https://www.sindutv.com/) |
-| Sirasa TV |  | 🟡 Official YouTube live, only when Sirasa is broadcasting on YouTube (not 24/7) | [sirasatv.lk](http://sirasatv.lk/) |
+| Sirasa TV |  | 🇱🇰 PEOTV stream, Sri Lanka only | [sirasatv.lk](http://sirasatv.lk/) |
 | Siyasa TV | general | — No public stream known |  |
-| Siyatha TV |  | ✅ Working | [siyathatv.lk](http://siyathatv.lk/) |
+| Siyatha TV |  | ✅ Working, plus 🇱🇰 PEOTV stream, Sri Lanka only | [siyathatv.lk](http://siyathatv.lk/) |
 | Sooriyan TV |  | ❌ No working stream (2 tested) |  |
 | Sri Sankara TV | religious | ❌ No working stream (1 tested) | [www.srisankaratv.com](https://www.srisankaratv.com/) |
 | Star Tamil Television | movies | ❌ No working stream (2 tested) |  |
 | Supreme TV |  | — No public stream known | [www.supremetv.lk](https://www.supremetv.lk/) |
 | Swarga TV |  | — No public stream known | [swargatv.com](http://swargatv.com/) |
-| Swarnavahini |  | ⚠️ Stream works, but Chrome blocks its CORS header; plays only with the proxy on | [swarnavahini.lk](https://swarnavahini.lk/) |
+| Swarnavahini |  | 🇱🇰 PEOTV stream, Sri Lanka only | [swarnavahini.lk](https://swarnavahini.lk/) |
 | Swarnavahini France | general | — No public stream known | [liveat8.lk/LIVESS](https://liveat8.lk/LIVESS/) |
 | Swarnavahini UAE | general | — No public stream known | [liveat8.lk/LIVESS](https://liveat8.lk/LIVESS/) |
 | Talent TV | sports | ✅ Working | [talenttv.lk](https://talenttv.lk/) |
 | The Buddhist |  | ✅ Working (official YouTube live) | [www.thebuddhist.tv](https://www.thebuddhist.tv/) |
 | ThePapare TV | news | — No public stream known | [www.thepapare.com](https://www.thepapare.com/) |
 | Three Vision TV | religious | — No public stream known | [3vision.lk](https://3vision.lk/) |
-| TNL TV | general | ❌ No working stream (2 tested) | [tnltv.lk](https://tnltv.lk/) |
+| TNL TV | general | 🇱🇰 PEOTV stream, Sri Lanka only | [tnltv.lk](https://tnltv.lk/) |
 | TV 1 | entertainment | ❌ No working stream (2 tested) | [tv1.lk](http://tv1.lk/) |
-| TV Derana |  | ✅ Working (official YouTube live) | [www.derana.lk](http://www.derana.lk/) |
+| TV Derana |  | 🇱🇰 PEOTV stream, Sri Lanka only | [www.derana.lk](http://www.derana.lk/) |
 | TV Didula |  | — No public stream known | [www.tvdidula.lk](https://www.tvdidula.lk/) |
 | UTV | general | — No public stream known | [www.utv.lk](https://www.utv.lk/) |
 | VAPA TV | education | — No public stream known | [www.dantv.lk](https://www.dantv.lk/) |
